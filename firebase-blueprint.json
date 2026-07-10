@@ -1,0 +1,79 @@
+{
+  "collections": {
+    "contacts": {
+      "fields": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "tier": { "type": "string" },
+        "message": { "type": "string" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "orders": {
+      "fields": {
+        "id": { "type": "string" },
+        "customerName": { "type": "string" },
+        "customerEmail": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "customerAddress": { "type": "string" },
+        "deliveryMethod": { "type": "string" },
+        "subtotal": { "type": "number" },
+        "deliveryFee": { "type": "number" },
+        "luxuryTax": { "type": "number" },
+        "total": { "type": "number" },
+        "date": { "type": "string" },
+        "createdAt": { "type": "timestamp" },
+        "items": { "type": "array" }
+      }
+    },
+    "products": {
+      "fields": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "priceNaira": { "type": "number" },
+        "description": { "type": "string" },
+        "features": { "type": "array" },
+        "imageUrl": { "type": "string" },
+        "highlight": { "type": "string" }
+      }
+    },
+    "divisions": {
+      "fields": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "subheading": { "type": "string" },
+        "description": { "type": "string" },
+        "accent": { "type": "string" },
+        "features": { "type": "array" }
+      }
+    },
+    "stats": {
+      "fields": {
+        "id": { "type": "string" },
+        "value": { "type": "string" },
+        "label": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "timeline": {
+      "fields": {
+        "id": { "type": "string" },
+        "year": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "details": { "type": "string" }
+      }
+    },
+    "testimonials": {
+      "fields": {
+        "id": { "type": "string" },
+        "quote": { "type": "string" },
+        "author": { "type": "string" },
+        "role": { "type": "string" },
+        "company": { "type": "string" },
+        "avatarLetter": { "type": "string" }
+      }
+    }
+  }
+}

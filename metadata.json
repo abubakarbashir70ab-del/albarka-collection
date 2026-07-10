@@ -1,0 +1,6 @@
+{
+  "name": "Albarka Collection",
+  "description": "Premium luxury digital universe of Albarka Collection, showcasing visionary brand divisions, innovative physical capsule designs, and state-of-the-art interactive WebGL landscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
